@@ -1,4 +1,4 @@
-# Como Utilizar o mod!
+# Como aplicar o mod!
 
 **Primeiramente baixe o arquivo .mcpack do versão mais recente do mod neste link** [aqui](https://github.com/HackerSinhos/sons-muito-altos-do-minecraft-bedrock/releases/)
 
